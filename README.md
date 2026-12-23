@@ -20,8 +20,6 @@ In the standard game, you know exactly what tools you have. In the **Shuffle Del
 
 Maha Flip offers two replacement questions at the same difficulty. Choose one before its answer options are revealed, then play that question instead of the original.
 
-Sanket Suchak is still part of the lifeline pool. It provides a strategic clue in video, audio, image, or text form to guide the contestant toward the correct answer without giving it away entirely.
-
 🛠️ Key Features
 ----------------
 
