@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Millionaire Shuffle Deluxe Format</title>
+        <link href="style.css" rel="stylesheet">
+        <script src="script.js" defer></script>
+    </head>
+    <body class="p-4 sm:p-8 flex items-center justify-center min-h-screen">
+        <div class="bg-gray-800 rounded-lg shadow-2xl p-6 sm:p-10 max-w-4xl w-full border border-gray-700">
+            <header class="text-center mb-8">
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-yellow-400 mb-4 tracking-tight">
+                    Who Wants to Be a Millionaire:
+                    <br class="hidden sm:inline">
+                    The Shuffle Deluxe Format
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-300">
+                    A thrilling new twist on the classic game show!
+                </p>
+            </header>
+
+            <!-- Concept Section -->
+            <section class="mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-yellow-500 mb-6 text-center">
+                    The Shuffle Concept
+                </h2>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-inner border border-gray-600">
+                    <p class="text-lg leading-relaxed mb-4">
+                        In this high-stakes version, contestants play a **single session** with a crucial twist:
+                        they are randomly assigned a unique set of lifelines before the game even begins!
+                    </p>
+                    <ul class="list-disc list-inside text-lg leading-relaxed space-y-2 pl-4">
+                        <li>
+                            <strong class="text-yellow-300">Random Lifeline Draw:</strong> Before starting their climb up the money tree, each contestant will randomly draw a specific number of unique lifelines.
+                        </li>
+                        <li>
+                            <strong class="text-yellow-300">Limited Lifelines:</strong> Each contestant receives **3 to 5 randomly determined lifelines** for their entire session.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Generation Section -->
+            <section class="mb-10">
+                <div class="mb-8 bg-slate-800 p-6 rounded-xl border border-slate-700 shadow-lg">
+                    <label for="hostSelect" class="block text-sm font-medium text-slate-300 mb-2">Select Game Host:</label>
+                    <select id="hostSelect" class="bg-slate-700 text-white border border-slate-600 rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 max-w-xs">
+                        <option value="Clarkson">Jeremy Clarkson</option>
+                        <option value="Combal">Camille Combal</option>
+                        <option value="Degn">Christian Degn</option>
+                        <option value="Dibrov">Dmitry Dibrov</option>
+                        <option value="Edoho">Frank Edoho</option>
+                        <option value="Godler">Jure Godler</option>
+                        <option value="Kanchev">Niki Kanchev</option>
+                        <option value="Khauli">Kosai Khauli</option>
+                        <option value="Kimmel">Jimmy Kimmel</option>
+                        <option value="McGuire">Eddie McGuire</option>
+                        <option value="Ninomiya">Kazunari Ninomiya</option>
+                        <option value="Palik">László Palik</option>
+                        <option value="Scotti">Gerry Scotti</option>
+                        <option value="Urbański">Hubert Urbański</option>
+                        <option value="van_Heerden">Rian van Heerden</option>
+                    </select>
+                </div>
+
+                <h2 class="text-3xl sm:text-4xl font-bold text-yellow-500 mb-6 text-center">
+                    Your Random Lifelines
+                </h2>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-inner border border-gray-600 flex flex-col items-center">
+                    <p class="text-lg mb-4 text-center">
+                        Click the button below to randomly generate your 3 to 5 lifelines for this session!
+                    </p>
+                    <button id="generateLifelinesBtn" class="btn-primary mb-6">
+                        Generate Lifelines
+                    </button>
+                    <div id="lifelineDisplay" class="text-xl text-yellow-300 font-semibold text-center min-h-[4rem]"></div>
+                </div>
+            </section>
+
+            <!-- Pool Section -->
+            <section class="mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-yellow-500 mb-6 text-center">
+                    The Full Lifeline Pool
+                </h2>
+                <div class="bg-gray-700 p-6 rounded-xl shadow-lg border border-gray-600">
+                    <ul class="list-none space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-green-400">✅</span>
+                            <div><strong class="text-gray-100">50:50:</strong> Removes two incorrect answers.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-green-400">📞</span>
+                            <div><strong class="text-gray-100">Phone-a-Friend:</strong> Call a friend for help.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-green-400">👨‍👩‍👧‍👦</span>
+                            <div><strong class="text-gray-100">Ask the Audience:</strong> Studio audience votes.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-orange-400">🔄</span>
+                            <div><strong class="text-gray-100">Switch the Question:</strong> Swap for a new question.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-blue-400">🎤</span>
+                            <div><strong class="text-gray-100">Ask the Host:</strong> Host attempts to help.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-purple-400">🌐</span>
+                            <div><strong class="text-gray-100">Ask the Nation:</strong> National poll results.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-purple-400">✌️</span>
+                            <div><strong class="text-gray-100">Double Dip:</strong> Allows two answers.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-yellow-500">🧑‍🤝‍🧑</span>
+                            <div><strong class="text-gray-100">Three Wise Men:</strong> Expert input.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-cyan-400">🚶</span>
+                            <div><strong class="text-gray-100">Ask One of the Audience:</strong> Pick one member.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-emerald-400">🚶‍♂️🚶‍♀️🚶</span>
+                            <div><strong class="text-gray-100">Ask Three of the Audience:</strong> Pick three members.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-lime-400">🧠</span>
+                            <div><strong class="text-gray-100">Ask the Expert:</strong> Field-specific expert help.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-fuchsia-400">🌟</span>
+                            <div><strong class="text-gray-100">Ask the Star:</strong> Celebrity input.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-indigo-400">⏭️</span>
+                            <div><strong class="text-gray-100">Jump the Question:</strong> Skip current question.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-purple-400">🔮</span>
+                            <div><strong class="text-gray-100">Crystal Ball:</strong> Reveals money value (Q1-9).</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-pink-400">➕</span>
+                            <div><strong class="text-gray-100">Plus One:</strong> Friend discusses on stage.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-blue-500">🤝</span>
+                            <div><strong class="text-gray-100">Extra Help:</strong> Additional stage help; if you don't have Plus One, treat it as a Plus One.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-gray-400">⚡</span>
+                            <div><strong class="text-gray-100">Power Paplu:</strong> Reuse a previous lifeline.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-red-600">🚨</span>
+                            <div><strong class="text-gray-100">Code Red:</strong> Companion can sway choice.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-teal-300">💬</span>
+                            <div><strong class="text-gray-100">Chat Room:</strong> Moderated online assistance.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-green-300">🧑‍🤝‍🧑</span>
+                            <div><strong class="text-gray-100">Ask A Friend:</strong> Consult audience friend.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-violet-300">❓</span>
+                            <div><strong class="text-gray-100">Ask the Contestants:</strong> Fellow players help.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-blue-400">🃏</span>
+                            <div><strong class="text-gray-100">Cards:</strong> Roll a d4 or draw from a deck of 4 playing cards to remove up to that many incorrect answers (1/A–3); on a 4 or King, remove none.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-indigo-500">📡</span>
+                            <div><strong class="text-gray-100">Sanket Suchak:</strong> Gives a strategic hint (Video, Audio, Image, or Text) toward the correct answer.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-3 text-2xl text-indigo-500">🔀</span>
+                            <div><strong class="text-gray-100">Maha Flip:</strong> Choose one of two replacement questions at the same difficulty; its answer options are revealed after you choose.</div>
+                        </li>
+                    </ul>
+
+                    <div id="lifelineGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-6"></div>
+                </div>
+            </section>
+
+            <!-- Money Tree Section -->
+            <section class="mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-yellow-500 mb-6 text-center">The Money Tree</h2>
+                <div class="bg-blue-900 bg-opacity-70 p-6 rounded-xl border border-blue-700 mb-8 text-center text-white">
+                    <h3 class="text-2xl font-bold text-blue-300 mb-2">🔀 Randomized Early Questions (1-10)</h3>
+                    <p class="text-lg">
+                        Values are shuffled: $100 up to $25,000. See <u><a href="https://millionaire.fandom.com/wiki/Money_Tree#13.09.2010_-_29.05.2015_(Syndicated)">this article</a></u>&nbsp;for more info.
+                    </p>
+                </div>
+                <div class="bg-gray-700 p-2 rounded-xl border border-gray-600 overflow-x-auto">
+                    <table class="w-full text-center money-tree-table">
+                        <thead>
+                            <tr><th>Q. No.</th><th>Value</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="text-yellow-400"><td>14</td><td>$1,000,000</td></tr>
+                            <tr><td>13</td><td>$500,000</td></tr>
+                            <tr><td>12</td><td>$250,000</td></tr>
+                            <tr class="safe-haven-row"><td>11</td><td>$100,000</td></tr>
+                            <tr><td>(Q1-10 Tier)</td><td>Randomized Values</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="mt-10 text-center text-gray-400 text-sm">
+                <p><span class="copyleft">&copy;</span> 2025-<span id="currentYear"></span> Ravi's World</p>
+            </footer>
+        </div>
+    </body>
+</html>
