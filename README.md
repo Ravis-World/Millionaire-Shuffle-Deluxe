@@ -16,6 +16,7 @@ In the standard game, you know exactly what tools you have. In the **Shuffle Del
 
 🔀 Newly Added Lifeline: Maha Flip
 ---------------------------------
+![Maha Flip](Images/Mega%20Flip.png)
 
 Maha Flip offers two replacement questions at the same difficulty. Choose one before its answer options are revealed, then play that question instead of the original.
 
